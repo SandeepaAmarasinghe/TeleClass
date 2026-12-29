@@ -42,7 +42,7 @@ Store YouTube class recordings, playlists, PDFs, images, ZIP files, notes, and a
 
 ### Upload Any Local File (PDFs, Images, ZIPs, Notes, Videos)
 - **Drag & Drop** any file from Finder onto the main window or directly onto any folder in the sidebar.
-- **OR Copy & Paste (`⌘V`)** files copied in Finder (or paste a YouTube URL!).
+- **OR Copy & Paste (`⌘⇧V`)** files copied in Finder (or paste a YouTube URL!).
 - **OR** press **`⌘U`** / click **`+` › Upload Local Files…**.
 - Images and PDFs show real thumbnail previews; other files show clean file-type icons. Double-click any file to download & open it (or right-click → **Save Copy As…**). Original local files are **never** deleted.
 
@@ -68,7 +68,7 @@ Store YouTube class recordings, playlists, PDFs, images, ZIP files, notes, and a
 |---|---|
 | `⌘N` | Import YouTube Video / Playlist |
 | `⌘U` | Upload Local Files |
-| `⌘V` | Paste Finder Files or YouTube Link |
+| `⌘⇧V` | Paste Finder Files or YouTube Link to Drive |
 | `⌘⇧N` | New Folder |
 | `⌘P` | Play / Open Selected Item |
 | `⌘,` | Telegram & App Settings |
